@@ -249,7 +249,7 @@ A：默认日志已做脱敏（密码、令牌等不会明文出现）。
 - **[下载点此](https://github.com/2117516450/yiban_signin/releases)**
 - 使用帮助 / 讨论：[Issues](https://github.com/2117516450/yiban_signin/issues)
 - 程序使用帮助 QQ 群：`643200955`
-- 作者博客（制作思路）：<https://www.wcyuns.cn/archives/yiban>
+- 制作思路来自博客：<https://www.wcyuns.cn/archives/yiban>
 
 提 issue 时建议附上：**版本号**（关于页可见）、**失败账号的日志片段**、
 以及你使用的**平台与文件名**，这样能最快定位。
